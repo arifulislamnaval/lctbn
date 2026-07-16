@@ -1,7 +1,7 @@
 # 🚢 Landing Craft Tank (LCT)
 
 <p align="center">
-  <img src="./LCT.JPG" alt="Landing Craft Tank" width="100%">
+  <img src="./lct.JPG" alt="Landing Craft Tank" width="100%">
 </p>
 
 <h2 align="center">03 × Landing Craft Tank (LCT)</h2>
