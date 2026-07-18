@@ -51,7 +51,7 @@ My role focuses on **structural engineering, production design, engineering docu
 ## 👨‍💼 Engineering Contributions
 
 - Developed detailed hull structural design based on the approved basic design package.
-- Prepared comprehensive production drawings for hull construction, block fabrication, assembly, and erection using **AVEVA Marine**.
+- Prepared comprehensive production drawings for hull construction, block fabrication, assembly, and erection.
 - Produced structural production documentation, including panel layouts, structural details, weld details, and fabrication drawings.
 - Coordinated structural interfaces with machinery, piping, electrical, and outfitting disciplines to ensure production readiness.
 - Reviewed production drawings for constructability, manufacturing efficiency, and compliance with contractual and technical requirements.
