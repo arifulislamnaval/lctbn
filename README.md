@@ -8,7 +8,7 @@
 
 <p align="center">
 <b>Bangladesh Navy (BN)</b><br>
-Senior Naval Architect | Design Review | Design Management | Project Coordination
+Senior Naval Architect | Structural Engineering | Production Design | Construction Support
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@ Senior Naval Architect | Design Review | Design Management | Project Coordinatio
 
 ## 📌 Project Summary
 
-Currently involved in the construction of **03 Landing Craft Tanks (LCTs)** for the **Bangladesh Navy**. The vessels are being built at a local shipyard to enhance the Navy's amphibious logistics and sealift capability. Designed for operation throughout the **Bay of Bengal**, the LCTs will support both **wartime and peacetime missions**, including the transportation of troops, vehicles, military equipment, and logistics along the coastal region from **Chattogram to St. Martin's Island and Mongla**.
+Currently involved in the construction of **03 Landing Craft Tanks (LCTs)** for the **Bangladesh Navy**. These amphibious logistics vessels are being built to support the transportation of troops, military vehicles, heavy equipment, and logistics throughout the **Bay of Bengal**.
 
-My responsibilities include **design review, design management, engineering coordination, and construction support**, ensuring compliance with the contractual technical specifications, quality standards, and project milestones throughout the shipbuilding process.
+My role focuses on **structural engineering, production design, engineering documentation, and construction support**, transforming the approved basic design into comprehensive production-ready structural drawings and ensuring efficient fabrication, assembly, and compliance with contractual and classification requirements.
 
 | **Client** | Bangladesh Navy (BN) |
 |:-----------|:---------------------|
@@ -31,7 +31,7 @@ My responsibilities include **design review, design management, engineering coor
 | **Quantity** | 03 Vessels |
 | **Project Status** | Ongoing |
 | **Role** | Senior Naval Architect |
-| **Scope** | Design Review • Design Management • Engineering Coordination • Construction Support |
+| **Scope** | Structural Engineering • Production Design • Construction Support |
 
 ---
 
@@ -50,36 +50,34 @@ My responsibilities include **design review, design management, engineering coor
 
 ## 👨‍💼 Engineering Contributions
 
-- Reviewed the complete vessel design against Bangladesh Navy tender specifications and contractual requirements.
-- Managed engineering documentation, design revisions, and technical approvals throughout the project lifecycle.
-- Coordinated multidisciplinary engineering activities involving hull structure, machinery, outfitting, electrical, and production engineering.
-- Verified compliance with applicable classification rules, statutory regulations, and Bangladesh Navy technical requirements.
-- Conducted design reviews to ensure constructability, production efficiency, and lifecycle maintainability.
-- Coordinated technical discussions with the client, shipyard production teams, equipment suppliers, and project stakeholders.
-- Supported construction activities by resolving engineering issues and implementing approved design modifications.
-- Assisted with quality inspections, construction monitoring, harbour acceptance activities, and preparation for sea trials and commissioning.
+- Developed detailed hull structural design based on the approved basic design package.
+- Prepared comprehensive production drawings for hull construction, block fabrication, assembly, and erection using **AVEVA Marine**.
+- Produced structural production documentation, including panel layouts, structural details, weld details, and fabrication drawings.
+- Coordinated structural interfaces with machinery, piping, electrical, and outfitting disciplines to ensure production readiness.
+- Reviewed production drawings for constructability, manufacturing efficiency, and compliance with contractual and technical requirements.
+- Provided engineering support to production teams by resolving structural design issues during fabrication and assembly.
+- Coordinated engineering changes and incorporated approved revisions throughout construction.
+- Supported construction, inspections, quality assurance activities, and preparation for sea trials and final delivery.
 
 ---
 
 ## ⭐ Technical Expertise Demonstrated
 
-**Landing Craft Design • Naval Shipbuilding • Design Review • Design Management • Engineering Coordination • Hull Structural Engineering • Production Engineering • Construction Support • Technical Documentation • Quality Assurance • Regulatory Compliance • Project Management**
+**Structural Engineering • Hull Structural Design • Production Design • Production Drawings • Construction Engineering • Engineering Documentation • AVEVA Marine • Shipyard Production Support • Technical Coordination • Quality Assurance**
 
 ---
 
 ## 💻 Engineering Software
 
-**AVEVA Marine • Maxsurf • Rhino3D • AutoCAD • ANSYS**
+**AVEVA Marine • AutoCAD • Rhino3D • Maxsurf • ANSYS**
 
 ---
-
-
 
 ## 📬 Contact
 
 **Md. Ariful Islam**
 
-**Senior Naval Architect | Ship Design | Structural Engineering | Design Management | Project Management | Classification Compliance**
+**Senior Naval Architect | Structural Engineering | Production Design | Ship Design | Classification Compliance**
 
 📧 ariful.buet1985@gmail.com
 
