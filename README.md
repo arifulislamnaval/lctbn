@@ -39,12 +39,10 @@ My role focuses on **structural engineering, production design, engineering docu
 
 | Parameter | Value |
 |:----------|------:|
-| Length Overall (LOA) | **70.0 m** |
+| Length Overall (LOA) | **74.0 m** |
 | Maximum Breadth | **13.0 m** |
 | Maximum Forward Draft | **1.00 m** |
 | Maximum Aft Draft | **2.20 m** |
-| Operational Area | **Bay of Bengal** |
-| Primary Mission | **Amphibious Logistics & Military Sealift** |
 
 ---
 
